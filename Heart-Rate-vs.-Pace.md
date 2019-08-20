@@ -1,0 +1,1 @@
+Visualising Heart Rate vs. Pace (preferably Grade Adjusted Pace or Pace on flat) allows us to determine if there is a linear correlation between the Heart Rate and Pace and determine thresholds there the heart rate jumps but with a stable pace.
