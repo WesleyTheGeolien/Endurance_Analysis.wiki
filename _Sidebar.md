@@ -1,2 +1,2 @@
-* https://github.com/WesleyTheGeolien/Endurance_Analysis/wiki
-* https://github.com/WesleyTheGeolien/Endurance_Analysis/wiki
+* [Home](https://github.com/WesleyTheGeolien/Endurance_Analysis/wiki)
+* [Potnetial Metrics](https://github.com/WesleyTheGeolien/Endurance_Analysis/wiki/Potential-Metrics)
