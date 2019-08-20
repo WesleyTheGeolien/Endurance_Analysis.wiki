@@ -1,0 +1,1 @@
+In the potential metrics section, each subpage should describe a novel combination of variables, what they mean, how to analyse them and what insights could be gained from them.
